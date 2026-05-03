@@ -14,7 +14,7 @@ pipeline {
 
         stage('Checkout') {
             steps {
-                git 'https://github.com/Aryan-Dot-Dev/ci-cd-test.git'
+                git 'https://github.com/Prathviraj-Chauhan/devops-practicle'
             }
         }
 
